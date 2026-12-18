@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  color: #26313f;
+  background: #f3f6f9;
+}
+
+header {
+  background: #0f4c5c;
+  color: #ffffff;
+  text-align: center;
+  padding: 2.5rem 1rem 1.5rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.1rem;
+}
+
+header p {
+  margin: 0.4rem 0 1.4rem;
+  color: #f6c667;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 0.7rem;
+  padding-bottom: 3px;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover,
+nav a.ativo {
+  border-bottom-color: #f6c667;
+}
+
+main {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+section {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 1.5rem 2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 8px rgba(15, 76, 92, 0.08);
+}
+
+h2 {
+  color: #0f4c5c;
+  margin-top: 0;
+  border-left: 4px solid #f6c667;
+  padding-left: 0.75rem;
+}
+
+h3 {
+  color: #0f4c5c;
+  margin: 0 0 0.4rem;
+}
+
+a {
+  color: #1d7a8c;
+}
+
+.cartoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.cartao {
+  border: 1px solid #dfe6ec;
+  border-radius: 8px;
+  padding: 1rem;
+  background: #fafcfd;
+}
+
+.cartao p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: #6b7785;
+  font-size: 0.9rem;
+}
