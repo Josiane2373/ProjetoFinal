@@ -4,6 +4,8 @@ Aplicação web simples para acompanhar o vencimento dos documentos de legaliza�
 
 Projeto Integrador Final do curso **Fundamentos de Git e GitHub (CEFET-MG)**.
 
+**Site publicado:** https://josiane2373.github.io/ProjetoFinal
+
 ## O problema
 
 Na rotina de legalização de empresas, cada cliente tem vários documentos com prazos diferentes. Quando um deles vence sem renovação, a empresa pode ser multada, ter o estabelecimento interditado ou ficar impedida de emitir notas fiscais. Controlar esses prazos em planilhas soltas ou de memória aumenta o risco de perder uma data.
