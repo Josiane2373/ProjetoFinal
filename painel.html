@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel de Vencimentos | Controle de Vencimentos</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/painel.css">
+</head>
+<body>
+  <header>
+    <h1>Controle de Vencimentos</h1>
+    <p>Legalização de empresas: alvarás, AVCB e certificado digital em dia</p>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="painel.html" class="ativo">Painel de vencimentos</a>
+      <a href="guia.html">Guia de documentos</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Resumo</h2>
+      <div class="resumo">
+        <div class="indicador vencido"><strong id="total-vencido">0</strong><span>Vencidos</span></div>
+        <div class="indicador atencao"><strong id="total-atencao">0</strong><span>Atenção (até 60 dias)</span></div>
+        <div class="indicador emdia"><strong id="total-emdia">0</strong><span>Em dia</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Cadastrar documento</h2>
+      <form id="form-documento">
+        <label>
+          Empresa
+          <input type="text" id="empresa" required placeholder="Ex.: Padaria Exemplo Ltda">
+        </label>
+        <label>
+          Documento
+          <select id="tipo" required>
+            <option value="Alvará de Funcionamento">Alvará de Funcionamento</option>
+            <option value="Alvará Sanitário">Alvará Sanitário</option>
+            <option value="AVCB">AVCB</option>
+            <option value="Certificado Digital">Certificado Digital</option>
+          </select>
+        </label>
+        <label>
+          Vencimento
+          <input type="date" id="vencimento" required>
+        </label>
+        <label>
+          Observação
+          <input type="text" id="observacao" placeholder="Opcional">
+        </label>
+        <button type="submit">Adicionar</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Documentos cadastrados</h2>
+      <div class="barra">
+        <label>
+          Filtrar:
+          <select id="filtro">
+            <option value="todos">Todos</option>
+            <option value="vencido">Vencidos</option>
+            <option value="atencao">Atenção</option>
+            <option value="emdia">Em dia</option>
+          </select>
+        </label>
+        <button type="button" id="restaurar" class="secundario">Restaurar exemplos</button>
+      </div>
+      <div class="tabela-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Empresa</th>
+              <th>Documento</th>
+              <th>Vencimento</th>
+              <th>Situação</th>
+              <th>Observação</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="lista"></tbody>
+        </table>
+      </div>
+      <p id="vazio" class="vazio" hidden>Nenhum documento para mostrar.</p>
+      <p class="aviso">As empresas de exemplo são fictícias. Os dados ficam salvos apenas neste navegador.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projeto Integrador Final, curso Fundamentos de Git e GitHub (CEFET-MG). Josiane Luiza da Silva, 2026.</p>
+  </footer>
+
+  <script src="js/exemplos.js"></script>
+  <script src="js/painel.js"></script>
+</body>
+</html>
