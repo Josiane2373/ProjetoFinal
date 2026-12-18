@@ -1,0 +1,138 @@
+.resumo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.indicador {
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+  border-top: 5px solid;
+  background: #fafcfd;
+}
+
+.indicador strong {
+  display: block;
+  font-size: 2rem;
+}
+
+.indicador.vencido { border-color: #c0392b; color: #c0392b; }
+.indicador.atencao { border-color: #d68910; color: #b9770e; }
+.indicador.emdia   { border-color: #1e8449; color: #1e8449; }
+
+.indicador span {
+  color: #4a5562;
+  font-size: 0.9rem;
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 0.8rem;
+  align-items: end;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  color: #4a5562;
+  gap: 0.25rem;
+}
+
+input,
+select {
+  padding: 0.5rem;
+  border: 1px solid #c9d3dc;
+  border-radius: 6px;
+  font: inherit;
+}
+
+button {
+  padding: 0.55rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background: #0f4c5c;
+  color: #ffffff;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d7a8c;
+}
+
+button.secundario {
+  background: #e7eef3;
+  color: #0f4c5c;
+}
+
+button.remover {
+  background: transparent;
+  color: #c0392b;
+  padding: 0.2rem 0.4rem;
+  font-size: 0.85rem;
+}
+
+.barra {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.barra label {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.tabela-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.6rem 0.5rem;
+  border-bottom: 1px solid #e3e9ee;
+}
+
+th {
+  color: #0f4c5c;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+}
+
+.etiqueta {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.etiqueta.vencido { background: #fadbd8; color: #922b21; }
+.etiqueta.atencao { background: #fdebd0; color: #9c640c; }
+.etiqueta.emdia   { background: #d5f5e3; color: #196f3d; }
+
+.vazio {
+  text-align: center;
+  color: #6b7785;
+}
+
+.aviso {
+  font-size: 0.85rem;
+  color: #6b7785;
+  margin-bottom: 0;
+}
